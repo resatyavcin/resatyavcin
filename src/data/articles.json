@@ -1,0 +1,20 @@
+{
+  "articles": [
+    {
+      "id": "git-is-akisini-nasil-saglikli-yonetirim",
+      "title": "Git İş Akışını Nasıl Sağlıklı Yönetirim?",
+      "url": "https://medium.com/@resatyavcin/git-i%CC%87%C5%9F-ak%C4%B1%C5%9F%C4%B1n%C4%B1-nas%C4%B1l-sa%C4%9Fl%C4%B1kl%C4%B1-y%C3%B6netirim-68df73de7ad8",
+      "category": "writing",
+      "description": "Daha okunabilir bir Git geçmişi için branch, rebase ve merge süreçlerini nasıl yönetiyorum?",
+      "author": "Reşat Yavçin"
+    },
+    {
+      "id": "addy-osmani-claude-code-guide",
+      "title": "Claude Code ile yazılım geliştirme rehberi",
+      "url": "https://x.com/addyosmani/status/2125492213903978917",
+      "category": "reading",
+      "description": "Addy Osmani’nin X’te paylaştığı pratik rehber.",
+      "author": "Addy Osmani"
+    }
+  ]
+}
