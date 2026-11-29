@@ -15,6 +15,6 @@ export const SITE = {
   articles: {
     // Gist'teki articles.json dosyasının Raw bağlantısı.
     // Boşken src/data/articles.json kullanılır.
-    gistRawUrl: "",
+    gistRawUrl: "https://gist.githubusercontent.com/resatyavcin/90d2d7b371ae14975322dfeb727eaefc/raw/articles.json",
   },
 } as const;
